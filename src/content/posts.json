@@ -1,5 +1,37 @@
 [
   {
+    "_id": "post-1795886365437-vmxa44",
+    "title": "Why does your voice sound weird on recordings?",
+    "slug": "voice-on-recordings",
+    "lead": "Ever played back a voice memo and thought, who is that?",
+    "content": "Here is why it sounds so strange. When I talk, I hear my own voice two ways at once. Some of it travels through the air to my ears, like everyone else hears it. But some of it vibrates through the bones of my skull to my inner ear. Bone carries low sounds well, so the voice in my head sounds deeper and fuller.\n\nA recording only catches the air part. So it sounds thinner and higher, a bit like a stranger. The funny part is that the recording is the real one. That is what you all hear every day.\n\nDoes your recorded voice surprise you too?",
+    "sources": [
+      {
+        "label": "Scientific American - Why does my voice sound so different when it is recorded and played back?",
+        "url": "https://www.scientificamerican.com/article/why-does-my-voice-sound-different/"
+      },
+      {
+        "label": "Frontiers for Young Minds - How Air and Bones Can Help You to Hear",
+        "url": "https://www.frontiersin.org/articles/10.3389/frym.2025.1480846"
+      },
+      {
+        "label": "Wikipedia - Bone conduction",
+        "url": "https://en.wikipedia.org/wiki/Bone_conduction"
+      },
+      {
+        "label": "Cover photo: cottonbro studio / Pexels",
+        "url": "https://www.pexels.com/photo/girl-sitting-with-smartphone-6594306/"
+      }
+    ],
+    "coverImageUrl": "https://images.pexels.com/photos/6594306/pexels-photo-6594306.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "coverImageAlt": "A teenage girl in a hoodie with earphones, listening to her phone",
+    "seoTitle": "Why does your voice sound weird on recordings? | Lexies Scrubs",
+    "metaDescription": "Ever played back a voice memo and thought, who is that?",
+    "excerpt": "Ever played back a voice memo and thought, who is that?",
+    "publishedAt": "2026-11-28T00:00:00.000Z",
+    "updatedAt": "2026-11-28T00:00:00.000Z"
+  },
+  {
     "_id": "post-1795711435212-fxw3rc",
     "title": "Happy Thanksgiving from Lexies Scrubs!",
     "slug": "happy-thanksgiving-2026",
