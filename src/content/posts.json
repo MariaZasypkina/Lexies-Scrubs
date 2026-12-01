@@ -1,5 +1,41 @@
 [
   {
+    "_id": "post-1796147127348-gnhqqw",
+    "title": "Why do we sneeze when we look at the sun?",
+    "slug": "why-do-we-sneeze-when-we-look-at-the-sun",
+    "lead": "Have you ever stepped out of a dark room into bright sunshine and sneezed right away?",
+    "content": "It is not an allergy, and you are not imagining it.\n\nIt is called the photic sneeze reflex, and scientists gave it the perfect name: ACHOO syndrome. Bright light hits your eyes, and the signal meant for your pupils gets crossed with the nerve that runs your sneeze. Your brain reads sunshine as a tickle in your nose.\n\nIt runs in families. If one of your parents has it, you have about a fifty-fifty chance of getting it too. And it is common: as many as one in three people sneeze at bright light.\n\nDo you sneeze when you step into the sun?",
+    "sources": [
+      {
+        "label": "Cleveland Clinic - Achoo Syndrome: Why the Sun Makes You Sneeze",
+        "url": "https://health.clevelandclinic.org/why-does-the-sun-cause-me-to-sneeze"
+      },
+      {
+        "label": "Mayo Clinic - Can the sun make you sneeze?",
+        "url": "https://www.mayoclinic.org/connected-care/can-the-sun-make-you-sneeze/cpt-20446994"
+      },
+      {
+        "label": "Discover Magazine - Why Does the Sun Make Me Sneeze?",
+        "url": "https://www.discovermagazine.com/health/why-does-the-sun-make-me-sneeze"
+      },
+      {
+        "label": "Wikipedia - Photic sneeze reflex",
+        "url": "https://en.wikipedia.org/wiki/Photic_sneeze_reflex"
+      },
+      {
+        "label": "Cover photo: Andrea Piacquadio / Pexels",
+        "url": "https://www.pexels.com/photo/3783806/"
+      }
+    ],
+    "coverImageUrl": "https://images.pexels.com/photos/3783806/pexels-photo-3783806.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "coverImageAlt": "A young woman sneezing into a tissue in warm sunlight",
+    "seoTitle": "Why do we sneeze when we look at the sun? | Lexies Scrubs",
+    "metaDescription": "Have you ever stepped out of a dark room into bright sunshine and sneezed right away?",
+    "excerpt": "Have you ever stepped out of a dark room into bright sunshine and sneezed right away?",
+    "publishedAt": "2026-12-01T00:00:00.000Z",
+    "updatedAt": "2026-12-01T00:00:00.000Z"
+  },
+  {
     "_id": "post-1795886365437-vmxa44",
     "title": "Why does your voice sound weird on recordings?",
     "slug": "voice-on-recordings",
