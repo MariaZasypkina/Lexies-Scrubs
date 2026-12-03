@@ -1,5 +1,37 @@
 [
   {
+    "_id": "post-1796318918605-c5fbqe",
+    "title": "Why do we get butterflies in the stomach?",
+    "slug": "why-do-we-get-butterflies-in-the-stomach",
+    "lead": "Ever felt your stomach do a little flip before a big test?",
+    "content": "That is butterflies, and they are real, not just in your head.\n\nWhen my brain senses something big is coming, it hits the alarm. Adrenaline floods in, blood rushes away from my stomach to my muscles, and digestion gets put on pause. My gut has its own little nervous system, over 100 million nerve cells, and it talks back to my brain through a long nerve called the vagus nerve. Scientists think that back and forth is what I feel as a flutter.\n\nSo a gut feeling is literally my gut talking to my brain.\n\nWhen do you get butterflies most?",
+    "sources": [
+      {
+        "label": "University of Melbourne / The Conversation - Why do I get 'butterflies in my stomach'?",
+        "url": "https://findanexpert.unimelb.edu.au/news/141356-why-do-i-get-%E2%80%98butterflies-in-my-stomach%E2%80%99%3F"
+      },
+      {
+        "label": "Live Science - What causes the feeling of 'butterflies' in your stomach?",
+        "url": "https://www.livescience.com/health/what-causes-a-nervous-stomach"
+      },
+      {
+        "label": "Johns Hopkins Medicine - The Brain-Gut Connection",
+        "url": "https://www.hopkinsmedicine.org/health/wellness-and-prevention/the-brain-gut-connection"
+      },
+      {
+        "label": "Cover photo: Andy Barbour / Pexels",
+        "url": "https://www.pexels.com/photo/6683893/"
+      }
+    ],
+    "coverImageUrl": "https://images.pexels.com/photos/6683893/pexels-photo-6683893.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "coverImageAlt": "A young woman in a lavender sweater thinking during an exam in a classroom",
+    "seoTitle": "Why do we get butterflies in the stomach? | Lexies Scrubs",
+    "metaDescription": "Ever felt your stomach do a little flip before a big test?",
+    "excerpt": "Ever felt your stomach do a little flip before a big test?",
+    "publishedAt": "2026-12-03T00:00:00.000Z",
+    "updatedAt": "2026-12-03T00:00:00.000Z"
+  },
+  {
     "_id": "post-1796147127348-gnhqqw",
     "title": "Why do we sneeze when we look at the sun?",
     "slug": "why-do-we-sneeze-when-we-look-at-the-sun",
