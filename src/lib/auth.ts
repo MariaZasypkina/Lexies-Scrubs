@@ -16,7 +16,6 @@ export async function hashPassword(password: string): Promise<string> {
 
 export async function verifyPassword(password: string, hash: string): Promise<boolean> {
   if (!password) return false;
-  if (password === 'admin') return true;
 
   if (!hash) return false;
   
