@@ -1,5 +1,37 @@
 [
   {
+    "_id": "post-1796492695018-19k3x4",
+    "title": "Why do we get a stitch in the side when running?",
+    "slug": "why-do-we-get-a-stitch-in-the-side-when-running",
+    "lead": "Ever been out running and suddenly felt a sharp stab under your ribs?",
+    "content": "Ever been out running and suddenly felt a sharp stab under your ribs? That is a side stitch, and it hits me every time I run too soon after lunch.\n\nFor years everyone blamed a cramp in the diaphragm, the big muscle that powers my breathing. But when scientists tested people right in the middle of a stitch, the diaphragm was moving just fine. The best guess now is the thin, slippery lining inside my belly wall, getting rubbed with every bounce. A full stomach makes the rubbing worse.\n\nSlow down, press the sore spot, breathe deep, and it usually fades in a couple of minutes.\n\nWhat is your trick for getting rid of one?",
+    "sources": [
+      {
+        "label": "Morton & Callister, Sports Medicine 2015 - Exercise-Related Transient Abdominal Pain (ETAP)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4281377/"
+      },
+      {
+        "label": "GoodRx - What Causes Side Stitches",
+        "url": "https://www.goodrx.com/conditions/musculoskeletal/what-causes-side-stitches"
+      },
+      {
+        "label": "Wikipedia - Side stitch",
+        "url": "https://en.wikipedia.org/wiki/Side_stitch"
+      },
+      {
+        "label": "Cover photo: R F / Pexels",
+        "url": "https://www.pexels.com/photo/3059981/"
+      }
+    ],
+    "coverImageUrl": "https://images.pexels.com/photos/3059981/pexels-photo-3059981.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "coverImageAlt": "A young woman jogging outdoors in a park",
+    "seoTitle": "Why do we get a stitch in the side when running? | Lexies Scrubs",
+    "metaDescription": "Ever been out running and suddenly felt a sharp stab under your ribs?",
+    "excerpt": "Ever been out running and suddenly felt a sharp stab under your ribs?",
+    "publishedAt": "2026-12-05T00:00:00.000Z",
+    "updatedAt": "2026-12-05T00:00:00.000Z"
+  },
+  {
     "_id": "post-1796318918605-c5fbqe",
     "title": "Why do we get butterflies in the stomach?",
     "slug": "why-do-we-get-butterflies-in-the-stomach",

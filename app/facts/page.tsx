@@ -118,7 +118,7 @@ export default function FactsPage() {
               disabled={page === 1}
               className="la-btn-primary px-6 py-2.5 disabled:cursor-not-allowed disabled:opacity-50"
             >
-              Older facts
+              Newer facts
             </button>
             <span className="la-subtitle">Page {page} of {totalPages}</span>
             <button
@@ -126,7 +126,7 @@ export default function FactsPage() {
               disabled={page === totalPages}
               className="la-btn-secondary px-6 py-2.5 disabled:cursor-not-allowed disabled:opacity-50"
             >
-              Newer facts
+              Older facts
             </button>
           </div>
         )}
