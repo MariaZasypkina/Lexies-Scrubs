@@ -1,5 +1,71 @@
 [
   {
+    "_id": "post-1796837461542-jmrq4u",
+    "title": "Why is blood red but veins look blue?",
+    "slug": "why-is-blood-red-but-veins-look-blue",
+    "lead": "Hold your wrist up and look at the veins there. They look blue, right? So why is my blood red when I get a cut?",
+    "mainExplanation": "Look at the inside of my wrist. The veins there are clearly blue, or maybe a little green. Now think about the last time I got a paper cut. The blood was red. Bright red. So which one is the lie?\n\nNeither, really. My blood is always red, and my veins only look blue. Both things are true at the same time, and the reason is a mix of chemistry and light.\n\nThe red color comes from hemoglobin. That is the protein packed inside my red blood cells, and its job is to carry oxygen from my lungs to the rest of my body. At the center of each hemoglobin molecule sits a tiny atom of iron, and iron plus oxygen gives blood its red color. When blood has just picked up oxygen in my lungs, it is bright cherry red. After it has delivered that oxygen to my muscles and organs and is heading back to my heart, it is a darker, deeper red. But it is red the whole way round. It never turns blue, not for a second.\n\nSo why do my veins look blue? That part is not about the blood at all. It is about light and skin.\n\nWhite light is made of many colors mixed together. When light hits my skin, the different colors behave differently. Red light sinks deep into the skin. Blue light does not get far at all, it bounces around near the surface and comes back out. Now put a vein under the skin. The red light that reaches down there gets swallowed by the dark red blood inside the vein, so very little red light comes back up. The blue light never reaches the vein, so it bounces back to my eye almost untouched. My brain compares the light coming from the vein with the light coming from the skin around it, and reads that difference as blue.\n\nScientists actually tested this. In a 1996 study, researchers modeled how light moves through skin and showed that a vein a little way under the surface cuts down the red light coming back much more than the blue light. The vein does not need to be blue, or even to reflect more blue light. The missing red light is enough for my brain to paint it blue.\n\nThat is also why the veins in my biology textbook are blue. It is a color code, a way to tell the two networks apart at a glance: red for the arteries carrying oxygen-rich blood away from the heart, blue for the veins bringing it back. The colors are labels, not portraits.\n\nAnd here is my favorite part. Blue blood does exist, just not in people. Horseshoe crabs carry oxygen with a copper-based protein called hemocyanin instead of iron-based hemoglobin, and their blood really is blue when it meets air. So the idea of blue blood is not crazy. It is just not ours.",
+    "mythOrTruth": {
+      "label": "Myth",
+      "text": "Blood turns blue inside your veins when it loses oxygen."
+    },
+    "mythOrTruthChoice": "Myth",
+    "mythOrTruthExplanation": "Blood turns blue inside your veins when it loses oxygen.",
+    "glossary": [
+      {
+        "term": "Hemoglobin",
+        "definition": "the iron-containing protein in red blood cells that carries oxygen around the body and gives blood its red color."
+      },
+      {
+        "term": "Deoxygenated blood",
+        "definition": "blood that has already delivered its oxygen to the body's tissues and is traveling back to the heart; it is dark red, never blue."
+      },
+      {
+        "term": "Hemocyanin",
+        "definition": "a copper-based protein that carries oxygen in the blood of horseshoe crabs and some other animals, and turns blue when oxygenated."
+      }
+    ],
+    "whyThisMatters": "This is one of those facts almost everyone gets wrong, and it matters because it shows how easily our eyes can trick us. What we see is not always what is there, and the same kind of light trick is behind how doctors read skin color, bruises, and veins. Knowing the real story means I can spot the myth the next time someone tells it.",
+    "keyTakeaways": [
+      "Human blood is always red: bright red with oxygen, dark red without it, never blue.",
+      "Veins look blue because skin scatters blue light back while the blood below absorbs the red light.",
+      "The blue veins in textbook diagrams are just a color code to tell arteries and veins apart."
+    ],
+    "sources": [
+      {
+        "label": "Britannica - Why Is Blood Red?",
+        "url": "https://www.britannica.com/video/Why-is-blood-red/-300798"
+      },
+      {
+        "label": "ThoughtCo - Is Deoxygenated Human Blood Blue?",
+        "url": "https://www.thoughtco.com/is-deoxygenated-human-blood-blue-603874"
+      },
+      {
+        "label": "UCSB Science Line - What color is blood until it hits oxygen?",
+        "url": "https://scienceline.ucsb.edu/getkey.php?key=6854"
+      },
+      {
+        "label": "Kienle et al., Applied Optics 1996 - Why do veins appear blue?",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/21085227/"
+      },
+      {
+        "label": "ScienceABC - If Blood Is Red, Why Do Veins Appear Blue Through The Skin?",
+        "url": "https://www.scienceabc.com/humans/if-blood-is-red-why-do-veins-appear-blue-through-the-skin"
+      },
+      {
+        "label": "Cover photo: lil artsy / Pexels",
+        "url": "https://www.pexels.com/photo/crop-woman-with-raising-hand-on-white-background-2838505/"
+      }
+    ],
+    "coverImageUrl": "https://images.pexels.com/photos/2838505/pexels-photo-2838505.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "coverImageAlt": "A young woman's arm raised by a bright window",
+    "seoTitle": "Why is blood red but veins look blue? | Lexies Scrubs",
+    "metaDescription": "Hold your wrist up and look at the veins there. They look blue, right? So why is my blood red when I get a cut?",
+    "excerpt": "Hold your wrist up and look at the veins there. They look blue, right? So why is my blood red when I get a cut?",
+    "publishedAt": "2026-12-09T00:00:00.000Z",
+    "updatedAt": "2026-12-09T00:00:00.000Z"
+  },
+  {
     "_id": "post-1796492695018-19k3x4",
     "title": "Why do we get a stitch in the side when running?",
     "slug": "why-do-we-get-a-stitch-in-the-side-when-running",
