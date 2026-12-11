@@ -1,4 +1,5 @@
 import { Metadata } from 'next';
+import ContactForm from './contact-form';
 
 export const metadata: Metadata = {
   title: 'Submit a Question | Lexi\'s Anatomy',
@@ -25,53 +26,7 @@ export default function ContactPage() {
           </p>
         </div>
 
-        <form className="la-card mb-8 p-8">
-          <div className="mb-6">
-            <label className="mb-2 block font-semibold text-[#26394d]">Use this form to:</label>
-            <ul className="list-disc list-inside space-y-2 text-[#3f5369]">
-              <li>Ask Lexi a question about biology or medicine.</li>
-              <li>Suggest a &quot;Myth or Truth&quot; idea.</li>
-              <li>Vote for a topic you would love to see next.</li>
-            </ul>
-          </div>
-
-          <div className="mb-6">
-            <label htmlFor="name" className="mb-2 block font-semibold text-[#26394d]">Your Name (optional)</label>
-            <input
-              type="text"
-              id="name"
-              className="la-input"
-              placeholder="Your name"
-            />
-          </div>
-
-          <div className="mb-6">
-            <label htmlFor="email" className="mb-2 block font-semibold text-[#26394d]">Your Email (optional)</label>
-            <input
-              type="email"
-              id="email"
-              className="la-input"
-              placeholder="your@email.com"
-            />
-          </div>
-
-          <div className="mb-6">
-            <label htmlFor="message" className="mb-2 block font-semibold text-[#26394d]">Your Message</label>
-            <textarea
-              id="message"
-              rows={6}
-              className="la-textarea"
-              placeholder="Ask your question or share your idea..."
-            />
-          </div>
-
-          <button
-            type="submit"
-            className="la-btn-primary w-full px-6 py-3"
-          >
-            Send Your Question
-          </button>
-        </form>
+        <ContactForm />
 
         <div className="la-soft-note border-l-4 border-[#5886a8] p-6">
           <p className="text-[#3f5369]">
