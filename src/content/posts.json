@@ -1,5 +1,75 @@
 [
   {
+    "_id": "post-1797011704848-cv2s08",
+    "title": "Why do we have fingerprints?",
+    "slug": "why-do-we-have-fingerprints",
+    "lead": "Look at your fingertips. Those swirls were with you before you were born, and no one else has your exact set. Not even an identical twin.",
+    "mainExplanation": "Look at your fingertips. Those tiny swirls and loops have been there since before you were born, and they will stay the same for the rest of your life. They grow as your hands grow, but the pattern never changes. And nobody else has your exact set. Not even an identical twin.\n\nMy fingerprints are made of tiny raised lines in my skin, called friction ridges. They sit in three basic patterns: arches, like little hills; loops, which curve back on themselves; and whorls, which spiral in circles. Every finger has its own pattern, so my left thumb and my right thumb do not match either.\n\nThey start forming surprisingly early. Around the 10th week of pregnancy, soft little swellings called volar pads appear on the fetus's fingertips, and the ridges begin to spread across them. By about the 16th week, the pattern is set.\n\nSo who decides the pattern? My genes sketch the broad outline. A 2022 study in the journal Cell found that limb-development genes shape whether a fingertip ends up with a loop, a whorl, or an arch. But the fine details, the tiny branches and endings, come from small things happening in the womb: where my fingers pressed, how I moved, the flow of fluid around me. That is why identical twins, who share the same DNA, still have different fingerprints. Their genes drew a similar sketch, but life in the womb filled it in differently.\n\nNow the big question: what are fingerprints actually for? Scientists still argue about it. For a long time, the textbook answer was grip, that the ridges work like the tread on a car tire. But in 2009, researchers tested that idea and found that on a smooth surface the ridges actually reduce the area of skin touching it, which should lower grip, not raise it. So the tire story is shaky.\n\nThe idea that holds up best is touch. When I slide my fingertip across a surface, the ridges turn that movement into tiny vibrations, and those vibrations land right in the range my deep touch sensors, called Pacinian corpuscles, are most sensitive to. The ridges act a bit like an amplifier, helping my nerves read fine texture. That is how I can tell silk from sandpaper without looking. A 2020 study found a second job: the furrows between the ridges help manage sweat, draining extra moisture while holding on to just enough, so my grip stays right whether my fingers start out dry or damp.\n\nAnd here is my favorite part. Koalas have fingerprints too. Researchers at the University of Adelaide found in the 1990s that koala prints are so close to ours that even under a microscope they are hard to tell apart. Koalas are the only non-primates known to have them, and they evolved them separately from us, long after our lines split. Chimpanzees and gorillas have them as well. A koala at a crime scene would be a detective's worst nightmare.",
+    "mythOrTruth": {
+      "label": "Myth",
+      "text": "Your fingerprints are copied straight from your DNA, so identical twins share them."
+    },
+    "mythOrTruthChoice": "Myth",
+    "mythOrTruthExplanation": "Your fingerprints are copied straight from your DNA, so identical twins share them.",
+    "glossary": [
+      {
+        "term": "Friction ridges",
+        "definition": "the tiny raised lines on your fingertips that make up your fingerprint."
+      },
+      {
+        "term": "Pacinian corpuscles",
+        "definition": "deep touch sensors under the skin that pick up vibrations and fine texture."
+      },
+      {
+        "term": "Volar pads",
+        "definition": "soft little swellings on a fetus's fingertips where the fingerprint ridges start to form."
+      }
+    ],
+    "whyThisMatters": "Your fingertips are how you read the world by touch, and fingerprints are part of that system, not just decoration. Knowing how they form also explains why they are yours alone, and why a koala could, in theory, confuse a detective. It is a good reminder that the body rarely does anything for one reason only.",
+    "keyTakeaways": [
+      "Your fingerprints form before you are born and stay the same for life.",
+      "Genes sketch the pattern, but small things in the womb fill in the details, so even identical twins have different prints.",
+      "They most likely sharpen your sense of touch, and koalas have them too."
+    ],
+    "sources": [
+      {
+        "label": "Washington State University - Ask Dr. Universe: Why do we have fingerprints?",
+        "url": "https://askdruniverse.wsu.edu/2025/12/04/why-do-we-have-fingerprints/"
+      },
+      {
+        "label": "Reader's Digest - Why Do We Have Fingerprints?",
+        "url": "https://www.rd.com/article/why-do-we-have-fingerprints/"
+      },
+      {
+        "label": "Live Science - Why Do We Have Fingerprints?",
+        "url": "https://www.livescience.com/why-do-humans-have-fingerprints.html"
+      },
+      {
+        "label": "ScienceABC - Why Are Fingerprints Unique And Why Do We Have Them?",
+        "url": "https://www.scienceabc.com/innovation/why-are-fingerprints-unique-and-why-do-we-have-them"
+      },
+      {
+        "label": "Healthline - Do Identical Twins Have the Same Fingerprints?",
+        "url": "https://www.healthline.com/health/do-identical-twins-have-the-same-fingerprints"
+      },
+      {
+        "label": "Live Science - Koalas Have Human-like Fingerprints",
+        "url": "https://www.livescience.com/14007-koalas-human-fingerprints.html"
+      },
+      {
+        "label": "Cover photo: Angela Roma / Pexels",
+        "url": "https://www.pexels.com/photo/human-s-fingers-in-close-up-photography-7479569/"
+      }
+    ],
+    "coverImageUrl": "https://images.pexels.com/photos/7479569/pexels-photo-7479569.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "coverImageAlt": "Fingertips in close-up showing fingerprint ridges",
+    "seoTitle": "Why do we have fingerprints? | Lexies Scrubs",
+    "metaDescription": "Look at your fingertips. Those swirls were with you before you were born, and no one else has your exact set. Not even an identical twin.",
+    "excerpt": "Look at your fingertips. Those swirls were with you before you were born, and no one else has your exact set. Not even an identical twin.",
+    "publishedAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
     "_id": "post-1796837461542-jmrq4u",
     "title": "Why is blood red but veins look blue?",
     "slug": "why-is-blood-red-but-veins-look-blue",
