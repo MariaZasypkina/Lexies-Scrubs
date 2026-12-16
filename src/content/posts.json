@@ -1,5 +1,67 @@
 [
   {
+    "_id": "post-1797443576903-yjji97",
+    "title": "Can bacteria from your gums reach your brain?",
+    "slug": "can-gum-bacteria-reach-your-brain",
+    "lead": "I saw a post saying bacteria from your gums cause Alzheimer's, written like it was settled science. The real story is interesting, but not as simple as that post made it sound.",
+    "mainExplanation": "I saw a post saying bacteria from your gums cause Alzheimer's disease, written like it was settled science. It scared me a little, so I went looking for the studies behind it. The real story is interesting, but not as simple as that post made it sound.\n\nThe bacterium has a long name: Porphyromonas gingivalis. It is one of the main bacteria behind chronic periodontitis, long-lasting gum disease, and it makes toxic enzymes called gingipains that help it damage tissue around your teeth.\n\nIn 2019, a team published a study in the journal Science Advances. They looked at brain tissue from people who had died with Alzheimer's, and they found DNA from this bacterium there. They also found its gingipain enzymes. One enzyme, RgpB, showed up in 96 percent of the Alzheimer's samples, and another, Kgp, in 91 percent. The more enzyme they found, the more it lined up with tau and ubiquitin, two proteins tied to Alzheimer's damage in the brain.\n\nHere is a part viral posts leave out. The enzymes also turned up in brains without dementia, in 52 percent and 39 percent of those samples. Finding traces in a brain is not proof it caused the disease. It could be part of the problem, or a passenger that got in later.\n\nThe mouse part was stronger. Infecting mice through the mouth let the bacteria reach the brain, raised amyloid-beta, a piece of Alzheimer's plaques, and damaged nerve cells. A drug blocking the enzymes lowered brain bacteria, blocked that amyloid, calmed inflammation, and protected hippocampus neurons. Hopeful, but mice are not people.\n\nSo it was tested in people. Atuzaginstat, a gingipain-blocking drug, went into the GAIN trial with 643 mild to moderate Alzheimer's patients. After 48 weeks it missed both main goals, thinking and daily life, in the whole group. A smaller group with the bacterium in their saliva showed a hint on a thinking test, but not in daily functioning. It also raised liver enzymes, regulators put it on hold in January 2022, and the company stopped it that August.\n\nAlso worth knowing: Cortexyme, the company developing that drug, funded the 2019 study, and the lead author worked there. That does not make it wrong, but it is a reason to read carefully.\n\nA 2025 review was careful: gum disease and this bacterium may be risk factors, and the biology makes sense, but evidence is not enough to call them an independent cause. No trial shows treating gum disease prevents or slows dementia.\n\nSo I still brush and floss. Healthy gums are worth having for plenty of reasons. I just do not believe my toothbrush is a proven shield against Alzheimer's, because nobody has shown that yet.",
+    "mythOrTruth": {
+      "label": "Myth",
+      "text": "Gum bacteria are proven to cause Alzheimer's, so brushing prevents it."
+    },
+    "mythOrTruthChoice": "Myth",
+    "mythOrTruthExplanation": "Gum bacteria are proven to cause Alzheimer's, so brushing prevents it.",
+    "glossary": [
+      {
+        "term": "Periodontitis",
+        "definition": "long-lasting gum disease that damages the tissue and bone holding your teeth."
+      },
+      {
+        "term": "Gingipains",
+        "definition": "toxic enzymes made by Porphyromonas gingivalis that help it damage tissue."
+      },
+      {
+        "term": "Amyloid-beta",
+        "definition": "a small protein piece that builds up into plaques in Alzheimer's brains."
+      }
+    ],
+    "whyThisMatters": "This is a good example of how a real finding can turn into a scary headline. Traces of a gum bacterium were found in Alzheimer's brains, and it harmed mouse brains, but the drug test in people missed its main goals. Knowing the difference helps you care about your gums without believing every post you see.",
+    "keyTakeaways": [
+      "DNA and toxic enzymes from a gum-disease bacterium were found in Alzheimer's brains, and also in some brains without dementia.",
+      "In mice the bacteria reached the brain and caused damage, but the enzyme-blocking drug missed its main goals in 643 patients.",
+      "Gum disease may be a risk factor for Alzheimer's, but it is not a proven cause, and no trial shows treating it prevents dementia."
+    ],
+    "sources": [
+      {
+        "label": "Dominy et al. 2019, Science Advances: Porphyromonas gingivalis in Alzheimer's disease brains",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30746447/"
+      },
+      {
+        "label": "Medscape: Gum Disease Strongly Implicated in Alzheimer's",
+        "url": "https://www.medscape.com/viewarticle/908527"
+      },
+      {
+        "label": "Cortexyme GAIN trial top-line results (atuzaginstat)",
+        "url": "https://www.lighthousepharma.com/388-gain-trial"
+      },
+      {
+        "label": "Cobb et al. 2025, Journal of the International Academy of Periodontology: Porphyromonas gingivalis and Alzheimer's disease, a narrative review",
+        "url": "https://www.perioiap.org/publications/316-january-june/316-porphyromonas-gingivalis-and-alzheimer-s-disease-a-narrative-review?downloadarticle=download"
+      },
+      {
+        "label": "Photo: Helena Lopes / Pexels",
+        "url": "https://www.pexels.com/photo/27176922/"
+      }
+    ],
+    "coverImageUrl": "https://images.pexels.com/photos/27176922/pexels-photo-27176922.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "coverImageAlt": "Young woman brushing her teeth in front of a bathroom mirror",
+    "seoTitle": "Can bacteria from your gums reach your brain? | Lexies Scrubs",
+    "metaDescription": "I saw a post saying bacteria from your gums cause Alzheimer's, written like it was settled science. The real story is interesting, but not as simple as that post made it sound.",
+    "excerpt": "I saw a post saying bacteria from your gums cause Alzheimer's, written like it was settled science. The real story is interesting, but not as simple as that post made it sound.",
+    "publishedAt": "2026-12-16T00:00:00.000Z",
+    "updatedAt": "2026-12-16T00:00:00.000Z"
+  },
+  {
     "_id": "post-1797011704848-cv2s08",
     "title": "Why do we have fingerprints?",
     "slug": "why-do-we-have-fingerprints",
