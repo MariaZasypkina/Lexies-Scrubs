@@ -1,5 +1,67 @@
 [
   {
+    "_id": "post-1797787099486-rapei9",
+    "title": "Why do we have wisdom teeth?",
+    "slug": "why-do-we-have-wisdom-teeth",
+    "lead": "About one in four people never grow at least one wisdom tooth, because it never formed. The rest of us inherit third molars built for bigger jaws and much tougher food.",
+    "mainExplanation": "About one in four people never grow at least one wisdom tooth. It is not hiding under the gum. It never formed at all. Some people simply skip part of the problem.\n\nWisdom teeth are third molars, the last set of molars at the very back of the mouth. They look like the first and second molars, though they can be a little smaller. They are also the last of the 32 permanent teeth to appear, usually coming in between 17 and 25. That late arrival is where the name comes from: they show up when you are older, and supposedly wiser.\n\nSo why do we have them at all? The answer is mostly in the distant past. Humans share wisdom teeth with our primate relatives. Monkeys, gorillas and chimpanzees all have them too. A few million years ago, early human ancestors had larger jaws and larger teeth than we do. Australopithecus afarensis, the species of the famous fossil Lucy, lived roughly 3 to 4 million years ago. Its jaw and teeth were much bigger and thicker than ours, with three big molars covered in thick enamel, and fossil skulls show signs of powerful chewing muscles.\n\nScientists think those robust jaws and teeth were needed because the food was hard work. Raw meat and tough plants are much more difficult to chew than most of what I eat.\n\nThen our food changed. Cooking, agriculture and food storage made meals much softer, so teeth had a less challenging job. Over a very long time, modern human jaws evolved to be smaller and our faces flatter. The third molars did not disappear at the same pace, so they are not as important now as they once were. Scientists describe wisdom teeth as vestigial, a body part that no longer does the job it did for our ancestors.\n\nThat mismatch is where the trouble starts. A wisdom tooth arrives last, into a jaw that may have no room left for it. Sometimes it gets stuck inside the jawbone and never fully comes up, or it only partly emerges. Dentists call that an impacted wisdom tooth, and it happens more often in the lower jaw than the upper one. A partly emerged tooth can mean pain, tooth decay or gum inflammation, which is why people have them pulled.\n\nBut removal is not automatic. If a wisdom tooth comes in fully, sits in the right position and stays healthy, it usually does not need to come out. A dentist can check whether your wisdom teeth are present, or look at X-ray pictures of your jaw if they have not emerged yet.\n\nScientists are not sure why some wisdom teeth never form, but it may come down to genes inherited from parents. Some argue missing them is an advantage in smaller modern jaws.",
+    "mythOrTruth": {
+      "label": "Myth",
+      "text": "Everyone has four wisdom teeth, and they always have to be removed."
+    },
+    "mythOrTruthChoice": "Myth",
+    "mythOrTruthExplanation": "Everyone has four wisdom teeth, and they always have to be removed.",
+    "glossary": [
+      {
+        "term": "Third molars",
+        "definition": "the last set of molars at the very back of the mouth, also called wisdom teeth."
+      },
+      {
+        "term": "Impacted tooth",
+        "definition": "a tooth that gets stuck in the gum or jawbone instead of coming in properly."
+      },
+      {
+        "term": "Vestigial structure",
+        "definition": "a body part that no longer has the function it had for our ancestors."
+      }
+    ],
+    "whyThisMatters": "Wisdom teeth are a small, personal piece of evolution. They made sense in bigger jaws chewing tougher food, and they cause problems now mostly because our jaws and our diet changed around them. Knowing that makes a dentist's X-ray less mysterious: the question is simply whether there is room, and whether the tooth is healthy.",
+    "keyTakeaways": [
+      "Wisdom teeth are third molars, the last permanent teeth to come in, usually between 17 and 25.",
+      "Our ancestors needed them for tough food and had bigger jaws with room for all 32 teeth.",
+      "About one in four people never grow at least one wisdom tooth, and a healthy, fully erupted one usually does not need to be removed."
+    ],
+    "sources": [
+      {
+        "label": "University of Pittsburgh: Why do people have wisdom teeth?",
+        "url": "https://www.pittwire.pitt.edu/pittwire/features-articles/curious-kids-wisdom-teeth"
+      },
+      {
+        "label": "Cleveland Clinic: Yes, Wisdom Teeth Can Cause Headaches",
+        "url": "https://health.clevelandclinic.org/wisdom-teeth-headache"
+      },
+      {
+        "label": "Cleveland Clinic: Wisdom Teeth Removal",
+        "url": "https://my.clevelandclinic.org/health/treatments/22119-wisdom-teeth-removal"
+      },
+      {
+        "label": "Cleveland Clinic: Vestigial Structures in Humans",
+        "url": "https://my.clevelandclinic.org/health/body/vestigial-structures-in-humans"
+      },
+      {
+        "label": "Photo: Tima Miroshnichenko / Pexels",
+        "url": "https://www.pexels.com/photo/5355694/"
+      }
+    ],
+    "coverImageUrl": "https://images.pexels.com/photos/5355694/pexels-photo-5355694.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "coverImageAlt": "Young woman in a dental chair while a dentist checks her teeth with a mirror",
+    "seoTitle": "Why do we have wisdom teeth? | Lexies Scrubs",
+    "metaDescription": "About one in four people never grow at least one wisdom tooth, because it never formed. The rest of us inherit third molars built for bigger jaws and much tougher food.",
+    "excerpt": "About one in four people never grow at least one wisdom tooth, because it never formed. The rest of us inherit third molars built for bigger jaws and much tougher food.",
+    "publishedAt": "2026-12-20T00:00:00.000Z",
+    "updatedAt": "2026-12-20T00:00:00.000Z"
+  },
+  {
     "_id": "post-1797725409068-qr2r3j",
     "title": "Why does the driver rarely get carsick?",
     "slug": "why-does-the-driver-rarely-get-carsick",
