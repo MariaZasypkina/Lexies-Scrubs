@@ -1,5 +1,63 @@
 [
   {
+    "_id": "post-1797725409068-qr2r3j",
+    "title": "Why does the driver rarely get carsick?",
+    "slug": "why-does-the-driver-rarely-get-carsick",
+    "lead": "The driver almost never gets carsick, but the passenger reading in the back seat does. The difference is prediction, and it explains why looking far ahead helps.",
+    "mainExplanation": "Have you noticed the driver almost never gets carsick, but the passenger reading in the back seat does? Same car, same curves. The answer is mostly about prediction.\n\nMy brain figures out how I am moving from a few sources at once. My eyes watch the world go by. The balance organs in my inner ear, the vestibular system, feel turns and changes in speed. Sensors in my muscles and joints report where my body is. Most of the time all three tell the same story, so I do not notice them working.\n\nCurved tubes in the inner ear, the semicircular canals, sense turning. Tiny crystals, nicknamed ear stones, help detect braking or speeding up. When those signals match what my eyes see, everything feels normal.\n\nMotion sickness starts when the signals disagree. Say I am a passenger staring at my phone. My eyes are fixed on a screen that moves with the car, so they report that I am sitting still. My inner ear feels every curve and every brake anyway. My brain gets two different reports about the same moment, and that mismatch can bring on nausea, dizziness, a cold sweat, and a headache.\n\nThe driver has an advantage I do not have as a passenger: they decide what happens next. They know when they are about to turn the wheel or press the brake, so their brain predicts the movement before it arrives. When the real signals come in, they match the prediction. Researchers who study this say anticipation is the key reason drivers feel much less discomfort than passengers. Even a front seat passenger is not fully protected, because they do not know if the next turn will be wide or tight, or how hard the driver will brake.\n\nOne study tested giving passengers a warning. On a test track, small vibrations announced upcoming lane changes, speeding up, and braking, and car sickness symptoms dropped by about 40 percent. Sound warnings helped less. The problem is not a weak stomach. It is missing information.\n\nThat is why the usual advice works. Looking far ahead lets my eyes confirm the movement my inner ear feels. The front seat helps, and so can fresh air. Reading or scrolling does the opposite: it locks my eyes on something still while my body keeps moving.\n\nThe mismatch can run the other way too. In a VR headset, my eyes see movement while my inner ear says I am sitting still, and that can feel sickening as well.\n\nSome people are more sensitive. Motion sickness is more common in children between 2 and 12 than in adults, and in people who get migraines. People often adapt with repeated exposure, though getting used to a big ship does not always protect you on a small boat.\n\nSo next time the back seat makes you miserable, it is probably not your stomach being dramatic. Your brain is getting mixed messages, and it really does not like that.",
+    "mythOrTruth": {
+      "label": "Myth",
+      "text": "Motion sickness means something is wrong with your stomach."
+    },
+    "mythOrTruthChoice": "Myth",
+    "mythOrTruthExplanation": "Motion sickness means something is wrong with your stomach.",
+    "glossary": [
+      {
+        "term": "Vestibular system",
+        "definition": "the balance organs in the inner ear that sense turning, tilting, and changes in speed."
+      },
+      {
+        "term": "Semicircular canals",
+        "definition": "three curved tubes in the inner ear that detect when your head turns."
+      },
+      {
+        "term": "Sensory mismatch",
+        "definition": "when your eyes, inner ear, and body send your brain different reports about how you are moving."
+      }
+    ],
+    "whyThisMatters": "Carsickness is a normal brain response to confusing signals, not a personal weakness. Knowing that makes the fixes make sense: give your brain better information by looking ahead, or remove the conflict by putting the phone away. It may matter even more in self-driving cars, where everyone is a passenger and nobody gets the driver's prediction advantage.",
+    "keyTakeaways": [
+      "Motion sickness happens when your eyes, inner ear, and body disagree about how you are moving.",
+      "Drivers rarely get carsick because they predict every turn and brake before it happens.",
+      "Looking far ahead and skipping screens helps, because then your eyes confirm what your inner ear feels."
+    ],
+    "sources": [
+      {
+        "label": "MSD Manual: Motion Sickness",
+        "url": "https://www.msdmanuals.com/home/injuries-and-poisoning/motion-sickness/motion-sickness"
+      },
+      {
+        "label": "TNO: Research on motion sickness",
+        "url": "https://www.tno.nl/en/newsroom/insights/2024/05/joint-research-motion-sickness-essential/"
+      },
+      {
+        "label": "Reuten et al. 2024, Transportation Research Part F: Anticipatory cues can mitigate car sickness on the road",
+        "url": "https://www.sciencedirect.com/science/article/pii/S136984782400175X"
+      },
+      {
+        "label": "Photo: Andrea Piacquadio / Pexels",
+        "url": "https://www.pexels.com/photo/3754311/"
+      }
+    ],
+    "coverImageUrl": "https://images.pexels.com/photos/3754311/pexels-photo-3754311.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "coverImageAlt": "Young woman in sunglasses sitting in the front passenger seat of a convertible",
+    "seoTitle": "Why does the driver rarely get carsick? | Lexies Scrubs",
+    "metaDescription": "The driver almost never gets carsick, but the passenger reading in the back seat does. The difference is prediction, and it explains why looking far ahead helps.",
+    "excerpt": "The driver almost never gets carsick, but the passenger reading in the back seat does. The difference is prediction, and it explains why looking far ahead helps.",
+    "publishedAt": "2026-12-19T00:00:00.000Z",
+    "updatedAt": "2026-12-19T00:00:00.000Z"
+  },
+  {
     "_id": "post-1797443576903-yjji97",
     "title": "Can bacteria from your gums reach your brain?",
     "slug": "can-gum-bacteria-reach-your-brain",
