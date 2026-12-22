@@ -1,5 +1,63 @@
 [
   {
+    "_id": "post-1797959725420-kd527c",
+    "title": "Why do babies have more bones than adults?",
+    "slug": "why-do-babies-have-more-bones-than-adults",
+    "lead": "Babies are born with about 275 to 300 bones, and most adults have 206. Nobody loses the extra ones; smaller pieces join together as a child grows.",
+    "mainExplanation": "A newborn has more bones than I do. That sounds backwards. I am much bigger than a baby, so I assumed I would win on bone count too. I do not.\n\nBabies are born with about 275 to 300 bones. Most adults have 206. The exact number at birth is not the same for every baby, because some bones may already have started joining together before birth. One baby might start closer to 275, another closer to 300.\n\nSo where do the extra bones go? They do not disappear, and nobody loses them on the way to growing up. As a child grows, smaller bones join together to make larger bones. The count goes down because separate pieces become one piece. Think of it less like losing bones and more like finishing a puzzle: the pieces are still there, they just stop being separate.\n\nMany of those early pieces are not hard bone yet. A lot of a baby's skeleton starts as cartilage, a tough but rubbery material. I already knew cartilage from places like my ears and nose, but in a baby it does much more work. Over time, cartilage hardens into bone and separate pieces fuse together. Doctors call that hardening process ossification. It starts before birth, when bones begin forming about eight weeks after conception, and it keeps going for years. Bone fusing continues until puberty or shortly after, and some hardening can continue into a person's twenties. Growing a finished skeleton is a long project.\n\nThe clearest example is the skull. Babies are born with five major skull bones, and they are not fully joined. Between them are soft spots called fontanelles. The big one on top of the head is the one most people notice. There is a smaller one at the back too. The back soft spot usually closes by about two or three months. The top one usually closes soon after the first birthday, and fontanelles generally close within the first year or two of life.\n\nThose soft spots are not a design flaw. Because the skull bones can shift a little, the head can mold during delivery, which makes birth easier. After birth, the gaps also leave room for the head and brain to grow quickly during the first year. A baby's skull is built to change shape first and become solid later.\n\nThat is the part I like most. An adult skeleton looks like the finished version, hard and fixed. A baby's skeleton is more like a draft that is still being edited. It is flexible where it needs to be, unfinished where growth needs room, and it slowly joins itself into the 206 bones most adults end up with.\n\nSo the next time someone says adults have 206 bones, I will remember the fuller story. We all started with more. Growing up did not take bones away. It joined them together.",
+    "mythOrTruth": {
+      "label": "Myth",
+      "text": "Babies lose their extra bones as they grow up."
+    },
+    "mythOrTruthChoice": "Myth",
+    "mythOrTruthExplanation": "Babies lose their extra bones as they grow up.",
+    "glossary": [
+      {
+        "term": "Cartilage",
+        "definition": "a tough, rubbery material that many baby bones start as before they harden."
+      },
+      {
+        "term": "Ossification",
+        "definition": "the process where cartilage hardens into bone and separate pieces fuse together."
+      },
+      {
+        "term": "Fontanelle",
+        "definition": "a soft spot between a baby's skull bones that have not joined yet."
+      }
+    ],
+    "whyThisMatters": "The changing bone count shows that a skeleton is not built all at once. A baby needs flexibility for birth and room for a fast-growing brain, while an adult needs a stronger, finished frame. The soft spots and extra pieces are how the body does both jobs at different ages.",
+    "keyTakeaways": [
+      "Babies are born with about 275 to 300 bones, while most adults have 206.",
+      "The extra bones are not lost; smaller pieces join together into larger bones as a child grows.",
+      "A baby's soft spots are gaps between skull bones that help during birth and leave room for the brain to grow."
+    ],
+    "sources": [
+      {
+        "label": "Cleveland Clinic: Here's How Many Bones Babies Have",
+        "url": "https://health.clevelandclinic.org/how-many-bones-does-a-baby-have"
+      },
+      {
+        "label": "Cleveland Clinic: Fontanelle (Baby Soft Spot)",
+        "url": "https://health.clevelandclinic.org/fontanelle-baby-soft-spot"
+      },
+      {
+        "label": "Verywell Health: Why Do Babies Have More Bones than Adults?",
+        "url": "https://www.verywellhealth.com/how-many-bones-babies-are-born-with-5189808"
+      },
+      {
+        "label": "Photo: the Amritdev / Pexels",
+        "url": "https://www.pexels.com/photo/18671562/"
+      }
+    ],
+    "coverImageUrl": "https://images.pexels.com/photos/18671562/pexels-photo-18671562.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "coverImageAlt": "Newborn baby wrapped in a white blanket",
+    "seoTitle": "Why do babies have more bones than adults? | Lexies Scrubs",
+    "metaDescription": "Babies are born with about 275 to 300 bones, and most adults have 206. Nobody loses the extra ones; smaller pieces join together as a child grows.",
+    "excerpt": "Babies are born with about 275 to 300 bones, and most adults have 206. Nobody loses the extra ones; smaller pieces join together as a child grows.",
+    "publishedAt": "2026-12-22T00:00:00.000Z",
+    "updatedAt": "2026-12-22T00:00:00.000Z"
+  },
+  {
     "_id": "post-1797787099486-rapei9",
     "title": "Why do we have wisdom teeth?",
     "slug": "why-do-we-have-wisdom-teeth",
