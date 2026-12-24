@@ -1,5 +1,59 @@
 [
   {
+    "_id": "post-1798144384619-lx0n35",
+    "title": "Does turkey really make you sleepy?",
+    "slug": "does-turkey-really-make-you-sleepy",
+    "lead": "After a big Christmas dinner, someone always blames the turkey for making everyone sleepy. The turkey is mostly innocent: a serving has about as much tryptophan as chicken.",
+    "mainExplanation": "After a big Christmas dinner, the couch starts to look very comfortable. Someone usually laughs and blames the turkey. I have heard this for years, and it sounds scientific enough to be true. Turkey contains tryptophan, tryptophan is linked to sleep, so turkey makes you sleepy. When I checked it properly, that neat little story fell apart.\n\nTryptophan is real, and it does matter. It is an essential amino acid, which means my body cannot make it and I have to get it from food. My body uses it to make proteins, and it is also a starting material for serotonin and melatonin. Serotonin helps regulate mood, and melatonin helps regulate sleep. So the myth is built on a true piece of chemistry. The problem is the amount.\n\nA serving of turkey, about 3 ounces, contains roughly 250 to 300 milligrams of tryptophan, according to Cleveland Clinic. That is not a special amount. Chicken contains tryptophan too, and so do eggs, cheese, fish, milk, oats, peanuts and soybeans. Britannica makes the same point: tryptophan is not unique to turkey, and the amount in turkey is far too small to cause drowsiness on its own. If turkey really knocked people out, an ordinary chicken dinner would do the same thing, and nobody warns me about that.\n\nSo why does everyone feel so sleepy after a holiday dinner? Look at the whole plate, not just the bird in the middle. A Christmas dinner is usually much bigger than a normal meal. There are potatoes, stuffing, rolls, desserts and second helpings. Cleveland Clinic points out that a meal with large amounts of carbohydrates can spike blood sugar at first, and then blood sugar falls, which can leave a person feeling lethargic. Britannica adds that large meals, especially ones rich in carbohydrates and fats, increase blood flow to the digestive tract for longer. More blood is busy helping with digestion, and that can leave a person feeling heavy, slow and tired.\n\nFor adults, alcohol can add to it, because alcohol itself makes people feel more relaxed and lethargic. And a short night of sleep before a busy holiday makes the whole effect stronger. None of that needs a special sleep chemical hiding in the turkey.\n\nI like this myth because it teaches a useful habit. A claim can use real science words and still be wrong. Tryptophan is connected to sleep, that part is true. But the dose in a serving of turkey is small, other everyday foods have just as much, and the huge meal around it explains the sleepy feeling much better. The turkey is not innocent because tryptophan does nothing. It is innocent because there is simply not enough of it on my plate to do what people blame it for.\n\nNext time I feel sleepy after Christmas dinner, I will blame the second helping of potatoes and pie before I blame the turkey.",
+    "mythOrTruth": {
+      "label": "Myth",
+      "text": "Turkey makes you sleepy because it is full of tryptophan."
+    },
+    "mythOrTruthChoice": "Myth",
+    "mythOrTruthExplanation": "Turkey makes you sleepy because it is full of tryptophan.",
+    "glossary": [
+      {
+        "term": "Tryptophan",
+        "definition": "an essential amino acid from food that the body uses to make proteins, serotonin and melatonin."
+      },
+      {
+        "term": "Serotonin",
+        "definition": "a chemical messenger that helps regulate mood and is used to make melatonin."
+      },
+      {
+        "term": "Melatonin",
+        "definition": "a hormone that helps regulate sleep and waking."
+      }
+    ],
+    "whyThisMatters": "This is a good example of how a true fact can turn into a wrong explanation. Knowing the amount matters: a chemical can be linked to sleep and still be present in food in amounts too small to make a person sleepy. Checking the dose and comparing turkey with other foods is what breaks the myth.",
+    "keyTakeaways": [
+      "Turkey has tryptophan, but only about 250 to 300 milligrams in a serving, about the same as chicken.",
+      "That amount is far too small to make a person sleepy on its own.",
+      "The sleepy feeling after a holiday dinner comes mostly from the size of the meal and all the carbohydrates and fats that come with it."
+    ],
+    "sources": [
+      {
+        "label": "Cleveland Clinic: Does Thanksgiving Dinner Make You Tired?",
+        "url": "https://health.clevelandclinic.org/does-thanksgiving-dinner-make-you-tired"
+      },
+      {
+        "label": "Britannica: Does Eating Turkey Make You Sleepy?",
+        "url": "https://www.britannica.com/topic/Does-Eating-Turkey-Make-You-Sleepy"
+      },
+      {
+        "label": "Photo: Tima Miroshnichenko / Pexels",
+        "url": "https://www.pexels.com/photo/5813819/"
+      }
+    ],
+    "coverImageUrl": "https://images.pexels.com/photos/5813819/pexels-photo-5813819.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "coverImageAlt": "Father carving a roast turkey at a family Christmas dinner",
+    "seoTitle": "Does turkey really make you sleepy? | Lexies Scrubs",
+    "metaDescription": "After a big Christmas dinner, someone always blames the turkey for making everyone sleepy. The turkey is mostly innocent: a serving has about as much tryptophan as chicken.",
+    "excerpt": "After a big Christmas dinner, someone always blames the turkey for making everyone sleepy. The turkey is mostly innocent: a serving has about as much tryptophan as chicken.",
+    "publishedAt": "2026-12-24T00:00:00.000Z",
+    "updatedAt": "2026-12-24T00:00:00.000Z"
+  },
+  {
     "_id": "post-1797959725420-kd527c",
     "title": "Why do babies have more bones than adults?",
     "slug": "why-do-babies-have-more-bones-than-adults",
