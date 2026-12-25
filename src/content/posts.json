@@ -1,5 +1,55 @@
 [
   {
+    "_id": "post-1798222185784-80ece2",
+    "title": "Merry Christmas 2026",
+    "slug": "merry-christmas-2026",
+    "lead": "Merry Christmas! One small fact for the holiday: a reindeer's reflective eye layer turns deep blue in winter, matching the Arctic twilight.",
+    "mainExplanation": "Merry Christmas! I hope today is slow, warm, and full of people you love. Since reindeer are basically the stars of the season, I wanted to share one small fact about their eyes, because it honestly sounds made up and it is not.\n\nBehind a reindeer's retina, the light-sensitive layer at the back of the eye, there is a reflective layer called the tapetum lucidum. It works a bit like a mirror. Light that passes through the retina gets reflected back, so the eye gets a second chance to catch it. Lots of animals have a layer like this, and it is part of why animal eyes can shine in the dark.\n\nWhat makes reindeer special is that their mirror changes with the season. In summer, it reflects gold and turquoise. In winter, it turns deep blue. Scientists writing in Proceedings of the Royal Society B in 2022 described reindeer as the only mammal known to adapt its eyes this way, season by season.\n\nThe blue is not decoration. In the Arctic winter, the sun stays below the horizon for a long stretch, and much of the light reindeer get is twilight, which is strongly blue. A deep blue reflective layer matches that light, and researchers think the extra sensitivity at the blue end helps reindeer find food and spot predators in the dim winter light.\n\nThe mirror itself is built from tiny parallel collagen fibers, and the color depends on how they are spaced. Seasonal changes in the fluid between those fibers can shift the reflection from gold-turquoise to blue, and back again when summer returns.\n\nSo the reindeer in the Christmas pictures are carrying a real winter upgrade inside their eyes. Merry Christmas, everyone.",
+    "mythOrTruth": {
+      "label": "Mostly true",
+      "text": "A reindeer's eyes turn blue in winter. The colored part you see from outside does not change. The reflective layer hidden behind the retina does."
+    },
+    "mythOrTruthChoice": "Mostly true",
+    "mythOrTruthExplanation": "A reindeer's eyes turn blue in winter. The colored part you see from outside does not change. The reflective layer hidden behind the retina does.",
+    "glossary": [
+      {
+        "term": "Tapetum lucidum",
+        "definition": "a reflective layer behind the retina that bounces light back through the eye, giving it a second chance to be detected."
+      },
+      {
+        "term": "Retina",
+        "definition": "the light-sensitive layer at the back of the eye that turns light into signals for the brain."
+      },
+      {
+        "term": "Twilight",
+        "definition": "the dim light before sunrise and after sunset. In the Arctic winter it can last for hours and looks strongly blue."
+      }
+    ],
+    "whyThisMatters": "This is a neat reminder that eyes are not fixed equipment. A reindeer's eye rebuilds part of itself for the season it is living in, matching the color of the light around it. It also shows why checking the details matters: the headline version, eyes turning blue, is close, but the real story is a hidden mirror changing color, and that is even better.",
+    "keyTakeaways": [
+      "Reindeer have a reflective layer behind the retina called the tapetum lucidum.",
+      "It reflects gold and turquoise in summer and turns deep blue in winter, matching Arctic twilight.",
+      "The change likely helps reindeer see better in dim winter light, for finding food and spotting predators."
+    ],
+    "sources": [
+      {
+        "label": "Proceedings of the Royal Society B 2022: Reindeer eyes seasonally adapt to ozone blue Arctic twilight",
+        "url": "https://royalsocietypublishing.org/rspb/article/289/1977/20221002/86488/Reindeer-eyes-seasonally-adapt-to-ozone-blue"
+      },
+      {
+        "label": "Photo: Francesco Ungaro / Pexels",
+        "url": "https://www.pexels.com/photo/3863779/"
+      }
+    ],
+    "coverImageUrl": "https://images.pexels.com/photos/3863779/pexels-photo-3863779.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "coverImageAlt": "Close-up of a reindeer's eye in the snow in Inari, Finland",
+    "seoTitle": "Merry Christmas 2026 | Lexies Scrubs",
+    "metaDescription": "Merry Christmas! One small fact for the holiday: a reindeer's reflective eye layer turns deep blue in winter, matching the Arctic twilight.",
+    "excerpt": "Merry Christmas! One small fact for the holiday: a reindeer's reflective eye layer turns deep blue in winter, matching the Arctic twilight.",
+    "publishedAt": "2026-12-25T00:00:00.000Z",
+    "updatedAt": "2026-12-25T00:00:00.000Z"
+  },
+  {
     "_id": "post-1798144384619-lx0n35",
     "title": "Does turkey really make you sleepy?",
     "slug": "does-turkey-really-make-you-sleepy",
