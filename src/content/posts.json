@@ -1,5 +1,63 @@
 [
   {
+    "_id": "post-1798478803564-m4qmzr",
+    "title": "The gene one scientist hunted for 17 years",
+    "slug": "the-gene-one-scientist-hunted-for-17-years",
+    "lead": "For 17 years, geneticist Mary-Claire King chased a gene many scientists were not sure existed. Her work led to BRCA1, and to a simple lesson: family history is medical information.",
+    "mainExplanation": "For 17 years, geneticist Mary-Claire King chased a gene that many scientists were not sure existed. She started this work in 1974, at a time when breast cancer was not usually thought of as a genetic condition. King kept noticing families where the disease appeared again and again, often in younger women. That pattern looked like more than bad luck. It looked like something being passed down.\n\nSo she studied those families. She compared relatives who had developed breast cancer with relatives who had not, looking for a piece of DNA that traveled with the disease. It is like knowing one house on a very long street holds the answer, without knowing which house.\n\nIn 1990, after 17 years of work, King's team mapped the inherited risk to chromosome 17, in a region called 17q21. That proved there was a gene to find, and gave everyone an address to search. Four years later, in 1994, a team led by Mark Skolnick at Myriad Genetics cloned and sequenced the gene itself. It was called BRCA1.\n\nHere is the part I find most surprising. Everyone has BRCA1. Normally, it helps repair damaged DNA, and it acts as a tumor suppressor, which means it helps stop cells from growing out of control. The problem starts when someone inherits a harmful change in the gene. Then the repair work is weaker, DNA damage can build up, and cancer becomes much more likely over a lifetime.\n\nMuch more likely is not the same as certain. The National Cancer Institute estimates that more than 60 percent of women with a harmful BRCA1 or BRCA2 change develop breast cancer in their lifetime, compared with about 13 percent of women in general. For ovarian cancer, the estimate with a harmful BRCA1 change is 39 to 58 percent, compared with about 1.1 percent in general. Those are ranges, because risk is personal and depends on more than one gene.\n\nThis is also where Angelina Jolie's story comes in. In 2013 she wrote in The New York Times that she carried a harmful BRCA1 change, and that her doctors estimated her own risk at 87 percent for breast cancer and 50 percent for ovarian cancer. Those figures were an estimate for her, not the risk for every carrier. She chose a preventive double mastectomy, and she wrote about it openly. In the 15 business days after her article, BRCA testing among commercially insured women in the United States rose by 64 percent, according to a study in The BMJ.\n\nI keep coming back to how this story started: not with a machine, but with a pattern in families, and one scientist who refused to drop it for 17 years. That is why doctors ask who in your family had what, and at what age. Sometimes the family tree is the first lab result.",
+    "mythOrTruth": {
+      "label": "Myth",
+      "text": "BRCA1 is a cancer gene, and carrying a harmful change means cancer is certain."
+    },
+    "mythOrTruthChoice": "Myth",
+    "mythOrTruthExplanation": "BRCA1 is a cancer gene, and carrying a harmful change means cancer is certain.",
+    "glossary": [
+      {
+        "term": "BRCA1",
+        "definition": "a gene everyone has that normally helps repair damaged DNA; a harmful inherited change in it raises breast and ovarian cancer risk."
+      },
+      {
+        "term": "Chromosome",
+        "definition": "a long, packaged strand of DNA that carries many genes; BRCA1 sits on chromosome 17."
+      },
+      {
+        "term": "Tumor suppressor",
+        "definition": "a gene that helps prevent cells from growing and dividing out of control."
+      }
+    ],
+    "whyThisMatters": "Knowing about an inherited BRCA1 change gives a person and their doctors real choices, like closer screening or preventive steps, instead of waiting and wondering. It also shows why family history is medical information, not small talk. A pattern across generations can point straight at a gene.",
+    "keyTakeaways": [
+      "Mary-Claire King spent 17 years proving that some breast cancer is inherited, mapping the risk to chromosome 17 in 1990.",
+      "BRCA1 normally helps repair damaged DNA; a harmful inherited change raises risk a lot, but cancer is not certain.",
+      "Family history matters: the pattern of illness across generations can be the first clue to a gene."
+    ],
+    "sources": [
+      {
+        "label": "Lasker Foundation: Mary-Claire King and the discovery of BRCA1",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4191015/"
+      },
+      {
+        "label": "National Cancer Institute: The discovery of BRCA1 and BRCA2",
+        "url": "https://www.cancer.gov/research/progress/discovery/brca"
+      },
+      {
+        "label": "MedlinePlus Genetics: BRCA1 gene",
+        "url": "https://medlineplus.gov/genetics/gene/brca1/"
+      },
+      {
+        "label": "Photo: Adam Knl / Pexels",
+        "url": "https://www.pexels.com/photo/31474398/"
+      }
+    ],
+    "coverImageUrl": "https://images.pexels.com/photos/31474398/pexels-photo-31474398.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "coverImageAlt": "Colorful DNA double-helix sculpture inside Valencia's science complex",
+    "seoTitle": "The gene one scientist hunted for 17 years | Lexies Scrubs",
+    "metaDescription": "For 17 years, geneticist Mary-Claire King chased a gene many scientists were not sure existed. Her work led to BRCA1, and to a simple lesson: family history is medical information.",
+    "excerpt": "For 17 years, geneticist Mary-Claire King chased a gene many scientists were not sure existed. Her work led to BRCA1, and to a simple lesson: family history is medical information.",
+    "publishedAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
     "_id": "post-1798222185784-80ece2",
     "title": "Merry Christmas 2026",
     "slug": "merry-christmas-2026",
