@@ -1,5 +1,63 @@
 [
   {
+    "_id": "post-1798651767444-o7hbr1",
+    "title": "Why do we get brain freeze?",
+    "slug": "why-do-we-get-brain-freeze",
+    "lead": "Nothing in your brain is freezing. The cold shock happens on the roof of your mouth, and a middle school student proved that eating slowly really helps.",
+    "mainExplanation": "Brain freeze has two names, and they could not sound more different. One is the name everyone uses at an ice cream stand. The other is sphenopalatine ganglioneuralgia, which I had to read twice. Doctors also call it an ice cream headache. It is that brief, sharp pain in the front of your head after something very cold, usually lasting a few seconds to two minutes.\n\nHere is the part that surprised me: nothing in your brain is freezing. The whole thing starts in your mouth. When a big bite of ice cream or a gulp of a frozen drink touches the roof of your mouth, the palate, that spot cools down very fast. The blood vessels there squeeze shut. Johns Hopkins describes this as a survival reflex, a way for the body to hold on to heat and protect its core temperature.\n\nThen the vessels open up again, quickly. That sudden squeeze and release is the problem. It sends a pain signal to the brain through a nerve called the trigeminal nerve. This nerve carries feeling from a lot of your face, and its upper branch reaches into your forehead. So even though the cold is in your mouth, the pain shows up higher, in your forehead or temples, or behind your eyes.\n\nDoctors call that referred pain: pain you feel in a different place from where it started. Your brain gets an urgent signal along a shared nerve and puts it in the wrong spot. The headache is real. Only the address is wrong.\n\nMy favorite evidence for all this comes from a student, not a big lab. Maya Kaczorowski was a middle school student in Hamilton, Canada, and she tested brain freeze at her own school. In her study, published in The BMJ in 2002, 145 students ate 100 milliliters of ice cream. One group had to finish in under 5 seconds. The other group still had about half left after 30 seconds. In the fast group, 27 percent reported an ice cream headache. In the slow group, it was 13 percent. Eating fast more than doubled the chance, and most of the headaches, 59 percent of them, lasted less than 10 seconds.\n\nSpeed gives the roof of your mouth a bigger cold shock, so smaller bites help. If a brain freeze hits anyway, warm the palate back up: press your tongue or thumb against the roof of your mouth, or sip warm water. Cleveland Clinic says it goes away on its own, without medicine.\n\nSo brain freeze is not your brain turning into an ice cube. It is a fast blood vessel reflex in the roof of your mouth, plus a nerve that reports the pain to the wrong address. And a middle school student proved the simplest prevention of all: slow down.",
+    "mythOrTruth": {
+      "label": "Myth",
+      "text": "Brain freeze means your brain is actually getting frozen by cold food."
+    },
+    "mythOrTruthChoice": "Myth",
+    "mythOrTruthExplanation": "Brain freeze means your brain is actually getting frozen by cold food.",
+    "glossary": [
+      {
+        "term": "Palate",
+        "definition": "the roof of your mouth, where very cold food triggers a brain freeze."
+      },
+      {
+        "term": "Trigeminal nerve",
+        "definition": "a large nerve that carries feeling from your face, including your forehead, to your brain."
+      },
+      {
+        "term": "Referred pain",
+        "definition": "pain you feel in a different place from where the signal started."
+      }
+    ],
+    "whyThisMatters": "Brain freeze is a small, safe example of something doctors think about all the time: where pain is felt is not always where the problem is. It also shows that a good science question does not need a fancy lab. A student with 145 classmates and a timer answered one that ended up in a medical journal.",
+    "keyTakeaways": [
+      "Nothing in your brain freezes; the cold shock happens on the roof of your mouth.",
+      "Blood vessels there squeeze shut, then open fast, and the trigeminal nerve reports the pain in your forehead.",
+      "Eating ice cream slowly really helps: in a student study, fast eaters got brain freeze about twice as often."
+    ],
+    "sources": [
+      {
+        "label": "Cleveland Clinic: Brain Freeze",
+        "url": "https://my.clevelandclinic.org/health/diseases/21478-brain-freeze"
+      },
+      {
+        "label": "Johns Hopkins Medicine: How to Ease Brain Freeze",
+        "url": "https://www.hopkinsmedicine.org/health/expert-qa/how-to-ease-brain-freeze"
+      },
+      {
+        "label": "Kaczorowski and Kaczorowski, The BMJ 2002: Ice cream evoked headache study",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC139031/"
+      },
+      {
+        "label": "Photo: Anna Pyshniuk / Pexels",
+        "url": "https://www.pexels.com/photo/7855286/"
+      }
+    ],
+    "coverImageUrl": "https://images.pexels.com/photos/7855286/pexels-photo-7855286.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "coverImageAlt": "Two scoops of ice cream in a waffle cone against a bright sky",
+    "seoTitle": "Why do we get brain freeze? | Lexies Scrubs",
+    "metaDescription": "Nothing in your brain is freezing. The cold shock happens on the roof of your mouth, and a middle school student proved that eating slowly really helps.",
+    "excerpt": "Nothing in your brain is freezing. The cold shock happens on the roof of your mouth, and a middle school student proved that eating slowly really helps.",
+    "publishedAt": "2026-12-30T00:00:00.000Z",
+    "updatedAt": "2026-12-30T00:00:00.000Z"
+  },
+  {
     "_id": "post-1798478803564-m4qmzr",
     "title": "The gene one scientist hunted for 17 years",
     "slug": "the-gene-one-scientist-hunted-for-17-years",
