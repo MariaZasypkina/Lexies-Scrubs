@@ -1,5 +1,63 @@
 [
   {
+    "_id": "post-1798849640527-4defqw",
+    "title": "Happy New Year 2027",
+    "slug": "happy-new-year-2027",
+    "lead": "Happy New Year! Firework colors come from metal salts, and blue is the hardest because the copper compound that glows blue falls apart if the flame gets too hot.",
+    "mainExplanation": "Happy New Year! I hope 2027 starts slow and kind for you. Since fireworks are basically the uniform of this holiday, I wanted to share one small fact about where their colors actually come from, because it is not dye and it is not paint.\n\nThe colors come from metal salts. Inside an aerial firework shell there are little pellets called stars, and the stars hold the color-making ingredients along with fuel and an oxidizer, which supplies oxygen so everything can burn fast and hot. When the shell bursts high in the air, the stars scatter and ignite, and that shower of burning pellets is the part we see.\n\nEach metal gives its own color. Strontium makes deep red. Barium makes green. Sodium gives yellow, the same yellow you see in some street lamps. Copper makes blue. Mix copper and strontium together and you can get purple. Even the gold sparks have a recipe: iron filings and small pieces of charcoal.\n\nHere is what is happening inside the flame. The heat pushes electrons in the metal atoms up to a higher energy level, called an excited state. They do not stay there. Almost right away they drop back down, and the extra energy leaves as light, in tiny packets called photons. The size of that energy drop is different for each metal, so the color of the light is different too. Chemists call the pattern of colors a fingerprint, because it is specific to the element making it.\n\nBlue is the hardest color of all, and the reason is a little unfair. The blue light comes from a copper compound, copper(I) chloride, that forms in the flame. It only glows blue inside a narrow temperature range. If the flame gets too hot, the compound breaks apart before it can shine, and the blue washes out. But a firework star also has to burn hot enough to be bright, and the bursting charge can push temperatures past 2,000°C (3,632°F). So the people who design fireworks have to walk a tightrope with blue: hot enough to glow, not so hot that the blue-maker falls apart.\n\nNext time you see a really clean, deep blue burst, that is the difficult one done well. Happy New Year, everyone.",
+    "mythOrTruth": {
+      "label": "Myth",
+      "text": "Firework colors come from colored dyes or paint mixed into the powder. They come from metal salts glowing in the flame."
+    },
+    "mythOrTruthChoice": "Myth",
+    "mythOrTruthExplanation": "Firework colors come from colored dyes or paint mixed into the powder. They come from metal salts glowing in the flame.",
+    "glossary": [
+      {
+        "term": "Metal salt",
+        "definition": "a compound containing a metal, used in fireworks to produce a specific color when heated."
+      },
+      {
+        "term": "Star",
+        "definition": "a small pellet inside a firework shell that burns and makes the colored sparks we see."
+      },
+      {
+        "term": "Excited state",
+        "definition": "a higher energy level an electron jumps to when heated, before dropping back and releasing light."
+      }
+    ],
+    "whyThisMatters": "A firework is a chemistry lesson that lasts three seconds. The same electron jumps that color the sky are how scientists identify elements by the light they give off, so every burst is quietly announcing what it is made of. Blue being hard is also a good reminder that in real chemistry, more heat is not always better.",
+    "keyTakeaways": [
+      "Firework colors come from metal salts in little pellets called stars: strontium red, barium green, sodium yellow, copper blue.",
+      "Heat pushes electrons to an excited state, and the light they release on the way back down has a color specific to each metal.",
+      "Blue is the hardest color because the copper compound that glows blue breaks apart if the flame gets too hot."
+    ],
+    "sources": [
+      {
+        "label": "USGS: What minerals produce the colors in fireworks?",
+        "url": "https://www.usgs.gov/media/images/what-minerals-produce-colors-fireworks"
+      },
+      {
+        "label": "American Chemical Society: The chemistry of fireworks",
+        "url": "https://www.acs.org/education/chemmatters/resources/fireworks-what-do-we-know-about-fireworks/further-exploration-activities.html"
+      },
+      {
+        "label": "Gluck, Klapotke and Kublbock, European Journal of Inorganic Chemistry 2020: blue pyrotechnic color",
+        "url": "https://doi.org/10.1002/ejic.201901097"
+      },
+      {
+        "label": "Photo: Pexels",
+        "url": "https://www.pexels.com/photo/2627924/"
+      }
+    ],
+    "coverImageUrl": "https://images.pexels.com/photos/2627924/pexels-photo-2627924.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "coverImageAlt": "Colorful fireworks, red green and blue bursts over a dark night sky",
+    "seoTitle": "Happy New Year 2027 | Lexies Scrubs",
+    "metaDescription": "Happy New Year! Firework colors come from metal salts, and blue is the hardest because the copper compound that glows blue falls apart if the flame gets too hot.",
+    "excerpt": "Happy New Year! Firework colors come from metal salts, and blue is the hardest because the copper compound that glows blue falls apart if the flame gets too hot.",
+    "publishedAt": "2027-01-01T00:00:00.000Z",
+    "updatedAt": "2027-01-01T00:00:00.000Z"
+  },
+  {
     "_id": "post-1798651767444-o7hbr1",
     "title": "Why do we get brain freeze?",
     "slug": "why-do-we-get-brain-freeze",
